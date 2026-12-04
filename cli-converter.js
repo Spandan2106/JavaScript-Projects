@@ -6,7 +6,6 @@ function showMenu() {
   console.log("\n=== CLI Unit Converter ===");
   console.log("3. Celsius to Fahrenheit");
       console.log("Please enter a valid number.");
-      return showMenu();
     showMenu();
   });
 function handleChoice(choice) {
