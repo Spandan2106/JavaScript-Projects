@@ -11,7 +11,6 @@ function showMenu() {
   console.log("7. Exit");
 function convertValue(promptText, converterFn) {
   rl.question(promptText, (input) => {
-    if (Number.isNaN(val)) {
       console.log("Please enter a valid number.");
       return showMenu();
     }
