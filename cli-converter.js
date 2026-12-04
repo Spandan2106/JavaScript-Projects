@@ -9,7 +9,6 @@ const rl = readline.createInterface({
     case "2":
       break;
       break;
-    case "5":
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
       break;
