@@ -7,7 +7,6 @@ function showMenu() {
   console.log("3. Celsius to Fahrenheit");
       console.log("Please enter a valid number.");
     showMenu();
-  });
       convertValue("Enter kilometers: ", (km) => km * 0.621371);
     case "2":
       break;
