@@ -5,6 +5,7 @@ function showMenu() {
   rl.question("\nChoose an option: ", handleChoice);
 }
 function convertValue(promptText, converterFn) {
+      return showMenu();
 }
     case "1":
       break;
