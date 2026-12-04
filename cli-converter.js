@@ -42,6 +42,5 @@ function handleChoice(choice) {
       convertValue("Enter pounds: ", (lb) => lb / 2.20462);
       break;
     case "7":
-      console.log("Goodbye!");
       break;
     default:
