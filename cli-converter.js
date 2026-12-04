@@ -11,5 +11,4 @@ const rl = readline.createInterface({
       break;
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
-      break;
     default:
