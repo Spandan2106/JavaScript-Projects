@@ -7,6 +7,7 @@ function showMenu() {
 }
     case "1":
       break;
+      break;
     case "3":
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
       break;
