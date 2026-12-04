@@ -6,6 +6,7 @@ function showMenu() {
 }
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
       break;
+      convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
     default:
       console.log("Invalid option.");
