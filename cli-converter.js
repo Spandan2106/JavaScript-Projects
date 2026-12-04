@@ -49,4 +49,3 @@ function handleChoice(choice) {
       console.log("Invalid option.");
       showMenu();
   }
-}
