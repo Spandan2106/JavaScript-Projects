@@ -1,4 +1,3 @@
-const rl = readline.createInterface({
 });
   console.log("\n=== CLI Unit Converter ===");
     case "2":
