@@ -19,6 +19,7 @@ function convertValue(promptText, converterFn) {
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
       break;
+    case "7":
       console.log("Goodbye!");
       rl.close();
       break;
