@@ -12,7 +12,6 @@ function showMenu() {
       return showMenu();
     showMenu();
   });
-}
 function handleChoice(choice) {
   switch (choice.trim()) {
     case "1":
