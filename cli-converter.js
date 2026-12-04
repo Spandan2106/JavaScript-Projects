@@ -1,6 +1,7 @@
 const rl = readline.createInterface({
 function showMenu() {
   console.log("1. Kilometers to Miles");
+  console.log("2. Miles to Kilometers");
   console.log("3. Celsius to Fahrenheit");
   console.log("4. Fahrenheit to Celsius");
   console.log("5. Kilograms to Pounds");
