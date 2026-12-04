@@ -15,6 +15,5 @@ function showMenu() {
     case "5":
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
-    case "6":
       break;
     default:
