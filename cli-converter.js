@@ -8,6 +8,7 @@ function showMenu() {
       break;
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
+      break;
       console.log("Goodbye!");
       break;
     default:
