@@ -4,4 +4,5 @@ function showMenu() {
   console.log("4. Fahrenheit to Celsius");
   rl.question("\nChoose an option: ", handleChoice);
 }
+    default:
       console.log("Invalid option.");
