@@ -8,6 +8,7 @@ function convertValue(promptText, converterFn) {
     const val = Number(input.trim());
       return showMenu();
     showMenu();
+  });
 }
 function handleChoice(choice) {
   switch (choice.trim()) {
