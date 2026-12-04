@@ -12,7 +12,6 @@ function convertValue(promptText, converterFn) {
   rl.question(promptText, (input) => {
       console.log("Please enter a valid number.");
       return showMenu();
-    }
     console.log("Result:", converterFn(val).toFixed(2));
     showMenu();
   });
