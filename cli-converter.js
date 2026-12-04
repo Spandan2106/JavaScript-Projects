@@ -4,6 +4,7 @@ function showMenu() {
   console.log("4. Fahrenheit to Celsius");
   rl.question("\nChoose an option: ", handleChoice);
 }
+    case "3":
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
       break;
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
