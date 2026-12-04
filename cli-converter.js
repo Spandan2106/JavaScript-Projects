@@ -18,6 +18,8 @@ function convertValue(promptText, converterFn) {
       break;
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
+    case "6":
+      convertValue("Enter pounds: ", (lb) => lb / 2.20462);
       break;
     case "7":
       console.log("Goodbye!");
