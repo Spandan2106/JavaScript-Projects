@@ -8,7 +8,6 @@ function showMenu() {
       console.log("Please enter a valid number.");
     showMenu();
   });
-function handleChoice(choice) {
       convertValue("Enter kilometers: ", (km) => km * 0.621371);
     case "2":
       break;
