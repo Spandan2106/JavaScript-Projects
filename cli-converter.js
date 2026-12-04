@@ -10,7 +10,6 @@ function showMenu() {
   console.log("5. Kilograms to Pounds");
   console.log("6. Pounds to Kilograms");
   console.log("7. Exit");
-  rl.question("\nChoose an option: ", handleChoice);
 function convertValue(promptText, converterFn) {
   rl.question(promptText, (input) => {
     if (Number.isNaN(val)) {
