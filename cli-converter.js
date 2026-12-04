@@ -13,6 +13,7 @@ function convertValue(promptText, converterFn) {
       break;
       break;
     case "3":
+      break;
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
       break;
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
