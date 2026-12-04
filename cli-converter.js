@@ -6,5 +6,6 @@ function showMenu() {
 }
     default:
       console.log("Invalid option.");
+  }
 }
 showMenu();
