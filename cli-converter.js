@@ -10,7 +10,6 @@ function showMenu() {
       convertValue("Enter kilometers: ", (km) => km * 0.621371);
     case "2":
       break;
-    case "3":
       break;
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
     case "5":
