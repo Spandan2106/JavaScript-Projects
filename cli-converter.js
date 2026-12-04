@@ -43,6 +43,5 @@ function handleChoice(choice) {
       break;
     case "7":
       console.log("Goodbye!");
-      rl.close();
       break;
     default:
