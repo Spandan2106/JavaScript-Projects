@@ -20,6 +20,7 @@ function convertValue(promptText, converterFn) {
       break;
       break;
       console.log("Goodbye!");
+      rl.close();
       break;
     default:
       console.log("Invalid option.");
