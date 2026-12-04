@@ -46,4 +46,3 @@ function handleChoice(choice) {
       rl.close();
       break;
     default:
-      console.log("Invalid option.");
