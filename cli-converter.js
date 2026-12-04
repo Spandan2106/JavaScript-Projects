@@ -13,7 +13,6 @@ function handleChoice(choice) {
     case "2":
       break;
     case "3":
-      convertValue("Enter Celsius: ", (c) => (c * 9) / 5 + 32);
       break;
     case "4":
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
