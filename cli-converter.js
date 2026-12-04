@@ -2,7 +2,6 @@ const rl = readline.createInterface({
   input: process.stdin,
 });
   console.log("\n=== CLI Unit Converter ===");
-    showMenu();
       convertValue("Enter kilometers: ", (km) => km * 0.621371);
     case "2":
       break;
