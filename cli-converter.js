@@ -4,6 +4,7 @@ function showMenu() {
   console.log("4. Fahrenheit to Celsius");
   rl.question("\nChoose an option: ", handleChoice);
 }
+function convertValue(promptText, converterFn) {
 }
     case "1":
       break;
