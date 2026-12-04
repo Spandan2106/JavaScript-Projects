@@ -6,6 +6,8 @@ function showMenu() {
 }
 function convertValue(promptText, converterFn) {
     const val = Number(input.trim());
+    if (Number.isNaN(val)) {
+      console.log("Please enter a valid number.");
       return showMenu();
     }
     console.log("Result:", converterFn(val).toFixed(2));
