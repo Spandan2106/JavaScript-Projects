@@ -5,6 +5,7 @@ function showMenu() {
   rl.question("\nChoose an option: ", handleChoice);
 }
 }
+    case "1":
       break;
     case "3":
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
