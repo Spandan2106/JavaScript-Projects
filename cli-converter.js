@@ -5,6 +5,7 @@ function showMenu() {
   rl.question("\nChoose an option: ", handleChoice);
 }
 function convertValue(promptText, converterFn) {
+  rl.question(promptText, (input) => {
     const val = Number(input.trim());
     if (Number.isNaN(val)) {
       console.log("Please enter a valid number.");
