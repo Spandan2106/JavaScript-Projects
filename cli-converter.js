@@ -7,6 +7,7 @@ function showMenu() {
 function convertValue(promptText, converterFn) {
     const val = Number(input.trim());
       return showMenu();
+    showMenu();
 }
     case "1":
       break;
