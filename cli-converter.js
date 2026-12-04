@@ -10,6 +10,7 @@ function convertValue(promptText, converterFn) {
     showMenu();
 }
     case "1":
+      convertValue("Enter kilometers: ", (km) => km * 0.621371);
       break;
     case "2":
       convertValue("Enter miles: ", (mi) => mi / 0.621371);
