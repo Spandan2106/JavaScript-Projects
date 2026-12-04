@@ -14,6 +14,7 @@ function convertValue(promptText, converterFn) {
       break;
     case "3":
       break;
+    case "4":
       convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
       break;
     case "5":
