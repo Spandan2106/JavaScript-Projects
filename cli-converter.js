@@ -1,4 +1,5 @@
 const rl = readline.createInterface({
+  input: process.stdin,
 });
 function showMenu() {
   console.log("\n=== CLI Unit Converter ===");
