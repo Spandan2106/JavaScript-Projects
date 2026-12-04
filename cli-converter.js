@@ -7,7 +7,6 @@ function showMenu() {
   console.log("3. Celsius to Fahrenheit");
   console.log("4. Fahrenheit to Celsius");
   console.log("5. Kilograms to Pounds");
-  console.log("7. Exit");
 function convertValue(promptText, converterFn) {
   rl.question(promptText, (input) => {
       console.log("Please enter a valid number.");
