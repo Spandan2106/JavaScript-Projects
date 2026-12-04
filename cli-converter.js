@@ -1,4 +1,5 @@
 const rl = readline.createInterface({
+});
 function showMenu() {
   console.log("\n=== CLI Unit Converter ===");
   console.log("1. Kilometers to Miles");
