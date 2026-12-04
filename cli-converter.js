@@ -3,6 +3,7 @@ function showMenu() {
   console.log("1. Kilometers to Miles");
   console.log("4. Fahrenheit to Celsius");
   console.log("5. Kilograms to Pounds");
+  console.log("6. Pounds to Kilograms");
   rl.question("\nChoose an option: ", handleChoice);
 }
 function convertValue(promptText, converterFn) {
