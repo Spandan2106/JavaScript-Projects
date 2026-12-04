@@ -11,7 +11,6 @@ function showMenu() {
     case "2":
       break;
       break;
-      convertValue("Enter Fahrenheit: ", (f) => ((f - 32) * 5) / 9);
     case "5":
       convertValue("Enter kilograms: ", (kg) => kg * 2.20462);
       break;
