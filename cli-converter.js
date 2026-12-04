@@ -9,6 +9,8 @@ function convertValue(promptText, converterFn) {
       return showMenu();
     showMenu();
 }
+function handleChoice(choice) {
+  switch (choice.trim()) {
     case "1":
       convertValue("Enter kilometers: ", (km) => km * 0.621371);
       break;
