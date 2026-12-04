@@ -5,7 +5,6 @@ const rl = readline.createInterface({
 function showMenu() {
   console.log("\n=== CLI Unit Converter ===");
   console.log("3. Celsius to Fahrenheit");
-  console.log("4. Fahrenheit to Celsius");
   console.log("5. Kilograms to Pounds");
       console.log("Please enter a valid number.");
       return showMenu();
