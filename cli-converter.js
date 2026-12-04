@@ -47,4 +47,3 @@ function handleChoice(choice) {
       break;
     default:
       console.log("Invalid option.");
-      showMenu();
