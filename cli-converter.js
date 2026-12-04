@@ -5,6 +5,7 @@ function showMenu() {
   rl.question("\nChoose an option: ", handleChoice);
 }
       break;
+      break;
     default:
       console.log("Invalid option.");
       showMenu();
