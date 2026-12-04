@@ -11,6 +11,8 @@ function convertValue(promptText, converterFn) {
 }
     case "1":
       break;
+    case "2":
+      convertValue("Enter miles: ", (mi) => mi / 0.621371);
       break;
     case "3":
       convertValue("Enter Celsius: ", (c) => (c * 9) / 5 + 32);
