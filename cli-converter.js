@@ -12,7 +12,6 @@ function showMenu() {
   console.log("6. Pounds to Kilograms");
   console.log("7. Exit");
   rl.question("\nChoose an option: ", handleChoice);
-}
 function convertValue(promptText, converterFn) {
   rl.question(promptText, (input) => {
     const val = Number(input.trim());
