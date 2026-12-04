@@ -7,6 +7,8 @@ function showMenu() {
 function convertValue(promptText, converterFn) {
     const val = Number(input.trim());
       return showMenu();
+    }
+    console.log("Result:", converterFn(val).toFixed(2));
     showMenu();
   });
 }
