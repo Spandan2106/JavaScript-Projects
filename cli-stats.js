@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-      const fullPath = path.join(currentDir, entry.name);
       if (entry.isDirectory()) {
         directories += 1;
         await walk(fullPath);
