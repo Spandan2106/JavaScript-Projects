@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-        directories += 1;
         await walk(fullPath);
       } else if (entry.isFile()) {
         files += 1;
