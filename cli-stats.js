@@ -13,3 +13,4 @@ async function getDirectoryStats(dirPath) {
 
     for (const entry of entries) {
       const fullPath = path.join(currentDir, entry.name);
+      if (entry.isDirectory()) {
