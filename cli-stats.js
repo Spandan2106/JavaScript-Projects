@@ -3,3 +3,4 @@
   };
 }
 
+async function getDirectoryStats(dirPath) {
