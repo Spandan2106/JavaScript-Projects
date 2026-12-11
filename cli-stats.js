@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-      console.log(`- Size:       ${stats.bytes} bytes`);
     } else if (stat.isDirectory()) {
       const stats = await getDirectoryStats(resolvedPath);
       console.log(`Directory: ${resolvedPath}`);
