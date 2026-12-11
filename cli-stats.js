@@ -16,3 +16,4 @@ async function getDirectoryStats(dirPath) {
       if (entry.isDirectory()) {
         directories += 1;
         await walk(fullPath);
+        files += 1;
