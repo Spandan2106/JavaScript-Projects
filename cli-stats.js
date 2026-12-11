@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-      console.log(`- Files:       ${stats.files}`);
       console.log(`- Directories: ${stats.directories}`);
       console.log(`- Total Size:  ${stats.totalBytes} bytes`);
     } else {
