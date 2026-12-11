@@ -17,4 +17,3 @@ async function getFileStats(filePath) {
     lines,
     words,
       console.error(`Error: Path not found -> ${resolvedPath}`);
-    }
