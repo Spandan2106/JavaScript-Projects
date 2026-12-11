@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-    console.log("Usage: node cli-stats.js <file-or-directory-path>");
     process.exitCode = 1;
     return;
   }
