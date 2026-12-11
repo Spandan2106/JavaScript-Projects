@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-  const target = process.argv[2];
 
   if (!target) {
     console.log("Usage: node cli-stats.js <file-or-directory-path>");
