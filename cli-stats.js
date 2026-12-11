@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-      const stats = await getDirectoryStats(resolvedPath);
       console.log(`Directory: ${resolvedPath}`);
       console.log(`- Files:       ${stats.files}`);
       console.log(`- Directories: ${stats.directories}`);
