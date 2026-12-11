@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-      console.log(`File: ${resolvedPath}`);
       console.log(`- Lines:      ${stats.lines}`);
       console.log(`- Words:      ${stats.words}`);
       console.log(`- Characters: ${stats.characters}`);
