@@ -15,3 +15,4 @@ async function getDirectoryStats(dirPath) {
       const fullPath = path.join(currentDir, entry.name);
       if (entry.isDirectory()) {
         directories += 1;
+        await walk(fullPath);
