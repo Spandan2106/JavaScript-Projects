@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-  let files = 0;
   let directories = 0;
   let totalBytes = 0;
 
