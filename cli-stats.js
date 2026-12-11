@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-  const resolvedPath = path.resolve(target);
 
   try {
     const stat = await fs.stat(resolvedPath);
