@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-  await walk(dirPath);
 
   return {
     files,
