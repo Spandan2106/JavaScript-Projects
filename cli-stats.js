@@ -11,3 +11,4 @@ async function getDirectoryStats(dirPath) {
   async function walk(currentDir) {
     const entries = await fs.readdir(currentDir, { withFileTypes: true });
 
+    for (const entry of entries) {
