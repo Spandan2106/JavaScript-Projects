@@ -38,4 +38,3 @@ async function getFileStats(filePath) {
     }
     process.exitCode = 1;
   }
-}
