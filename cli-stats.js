@@ -14,4 +14,3 @@ async function getFileStats(filePath) {
   const characters = content.length;
 
     lines,
-      console.error(`Error: Path not found -> ${resolvedPath}`);
