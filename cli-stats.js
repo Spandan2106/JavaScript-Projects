@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-    }
   } catch (err) {
     if (err.code === "ENOENT") {
       console.error(`Error: Path not found -> ${resolvedPath}`);
