@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-    } else {
       console.log(`Unsupported entry type at: ${resolvedPath}`);
     }
   } catch (err) {
