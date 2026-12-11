@@ -1,3 +1,4 @@
     characters,
     bytes: stat.size,
   };
+}
