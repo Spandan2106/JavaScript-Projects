@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-        await walk(fullPath);
       } else if (entry.isFile()) {
         files += 1;
         const stat = await fs.stat(fullPath);
