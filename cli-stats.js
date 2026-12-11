@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-async function main() {
   const target = process.argv[2];
 
   if (!target) {
