@@ -13,6 +13,5 @@ async function getFileStats(filePath) {
   const words = trimmed === "" ? 0 : trimmed.split(/\s+/).length;
   const characters = content.length;
 
-  return {
     lines,
       console.error(`Error: Path not found -> ${resolvedPath}`);
