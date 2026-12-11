@@ -4,3 +4,4 @@
 }
 
 async function getDirectoryStats(dirPath) {
+  let files = 0;
