@@ -36,4 +36,3 @@ async function getFileStats(filePath) {
     } else {
       console.error(`Error reading path: ${err.message}`);
     }
-    process.exitCode = 1;
