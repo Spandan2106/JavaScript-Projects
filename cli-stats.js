@@ -40,4 +40,3 @@ async function getFileStats(filePath) {
   }
 }
 
-main();
