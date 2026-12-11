@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-        files += 1;
         const stat = await fs.stat(fullPath);
         totalBytes += stat.size;
       }
