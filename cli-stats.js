@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-      console.log(`- Directories: ${stats.directories}`);
       console.log(`- Total Size:  ${stats.totalBytes} bytes`);
     } else {
       console.log(`Unsupported entry type at: ${resolvedPath}`);
