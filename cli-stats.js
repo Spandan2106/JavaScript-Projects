@@ -17,7 +17,6 @@ async function getFileStats(filePath) {
     lines,
     words,
     characters,
-    process.exitCode = 1;
     return;
   }
 
